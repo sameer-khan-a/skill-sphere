@@ -38,8 +38,8 @@ const getCourseImage = (course) => {
     (course?.category || "")
   ).toLowerCase();
 
-  const base =
-    "http://localhost:5000/uploads/img%20for%20courses/";
+const base =
+  `${import.meta.env.VITE_API_URL.replace(/\/api\/?$/, "")}/uploads/img%20for%20courses/`;
 
   const images = [
     { keywords: ["artificial intelligence"], file: "AI%20image.png" },
